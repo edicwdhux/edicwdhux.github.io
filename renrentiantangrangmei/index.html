@@ -1,0 +1,1044 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人人天堂_城市公益生活空间_社区共享空间平台</title>
+<meta name="description" content="人人天堂是面向城市的公益生活空间品牌，提供社区共享空间、公益创客工坊、邻里互助活动和轻食休憩场景，让每个人都能在日常中找到属于自己的温柔角落。">
+<meta name="keywords" content="人人天堂,公益生活空间,社区共享空间,邻里互助,公益创客,城市共享空间">
+<meta name="theme-color" content="#1f6f5c">
+<link rel="canonical" href="https://www.renrentiantang.example/">
+<meta property="og:title" content="人人天堂_城市公益生活空间_社区共享空间平台">
+<meta property="og:description" content="人人天堂是面向城市的公益生活空间品牌，提供社区共享空间、公益创客工坊、邻里互助活动和轻食休憩场景。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "人人天堂",
+  "alternateName": "人人天堂公益生活空间",
+  "url": "https://www.renrentiantang.example/",
+  "description": "人人天堂是面向城市的公益生活空间品牌，提供社区共享空间、公益创客工坊、邻里互助活动与轻食休憩场景。",
+  "logo": "https://www.renrentiantang.example/logo.png",
+  "foundingDate": "2019",
+  "areaServed": "中国",
+  "sameAs": ["https://www.renrentiantang.example/blog"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-deep:#12463b;
+  --brand-light:#e6f2ee;
+  --accent:#d98324;
+  --accent-soft:#fbeed9;
+  --ink:#1b2430;
+  --ink-soft:#43506b;
+  --line:#e3e8ee;
+  --bg:#f7faf9;
+  --white:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(28,54,48,.08);
+  --shadow-hover:0 18px 42px rgba(28,54,48,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+  transition:box-shadow .3s ease;
+}
+.site-header.scrolled{box-shadow:var(--shadow)}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;letter-spacing:.06em;
+  font-size:1.28rem;color:var(--brand-deep);
+}
+.logo-dot{
+  width:.82rem;height:.82rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px rgba(31,111,92,.12);
+}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:var(--white);
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{
+  display:block;width:18px;height:2px;background:var(--brand-deep);
+  border-radius:2px;transition:transform .3s ease,opacity .3s ease;
+}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+.primary-nav ul{display:flex;align-items:center;gap:1.6rem}
+.primary-nav a{
+  position:relative;font-weight:600;color:var(--ink-soft);
+  padding:.35rem 0;transition:color .25s ease;
+}
+.primary-nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;
+  background:var(--accent);transform:scaleX(0);transform-origin:left;
+  transition:transform .3s ease;border-radius:2px;
+}
+.primary-nav a:hover,.primary-nav a:focus-visible{color:var(--brand)}
+.primary-nav a:hover::after,.primary-nav a:focus-visible::after{transform:scaleX(1)}
+.nav-cta{
+  background:var(--brand);color:var(--white)!important;
+  padding:.6rem 1.25rem!important;border-radius:999px;
+  box-shadow:0 8px 18px rgba(31,111,92,.28);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.nav-cta::after{display:none}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(31,111,92,.34);color:var(--white)!important}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 12%,rgba(217,131,36,.16),transparent 46%),
+    radial-gradient(circle at 6% 82%,rgba(31,111,92,.18),transparent 48%),
+    linear-gradient(160deg,#eef7f4 0%,#f7faf9 52%,#fdf6ea 100%);
+  padding:clamp(3.2rem,7vw,6rem) 0 clamp(3rem,6vw,5rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(2rem,4vw,3.4rem);align-items:center;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--white);border:1px solid var(--line);
+  color:var(--brand-deep);font-weight:700;font-size:.86rem;
+  padding:.42rem 1rem;border-radius:999px;margin-bottom:1.2rem;
+  box-shadow:var(--shadow);
+}
+.hero-tag i{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);display:block}
+.hero h1{
+  font-size:clamp(2.05rem,4.4vw,3.35rem);
+  line-height:1.22;letter-spacing:-.01em;
+  color:var(--brand-deep);margin-bottom:1.1rem;
+}
+.hero h1 em{
+  font-style:normal;color:var(--brand);
+  background:linear-gradient(180deg,transparent 62%,var(--accent-soft) 62%);
+}
+.hero-lead{color:var(--ink-soft);font-size:1.05rem;max-width:34em;margin-bottom:1.7rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-bottom:1.9rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.85rem 1.7rem;border-radius:999px;font-weight:700;
+  transition:transform .25s ease,box-shadow .25s ease,background .25s ease;
+}
+.btn-primary{
+  background:var(--brand);color:var(--white);
+  box-shadow:0 10px 22px rgba(31,111,92,.3);
+}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 30px rgba(31,111,92,.36)}
+.btn-ghost{
+  background:var(--white);color:var(--brand-deep);
+  border:1px solid var(--line);box-shadow:var(--shadow);
+}
+.btn-ghost:hover{transform:translateY(-3px);border-color:var(--brand);color:var(--brand)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1.4rem,3vw,2.6rem)}
+.hero-stats div{min-width:88px}
+.hero-stats strong{
+  display:block;font-size:clamp(1.4rem,2.4vw,1.9rem);
+  color:var(--brand-deep);line-height:1.2;
+}
+.hero-stats span{font-size:.86rem;color:var(--ink-soft)}
+
+.hero-visual{position:relative}
+.hero-figure{
+  border-radius:26px;overflow:hidden;
+  box-shadow:0 26px 56px rgba(20,52,44,.2);
+  transform:rotate(1.1deg);
+  transition:transform .5s ease;
+}
+.hero-figure:hover{transform:rotate(0deg) translateY(-4px)}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;bottom:-1.1rem;left:-.4rem;
+  background:var(--white);border-radius:16px;padding:.9rem 1.2rem;
+  box-shadow:var(--shadow-hover);display:flex;align-items:center;gap:.75rem;
+  border:1px solid var(--line);
+}
+.hero-badge strong{display:block;color:var(--brand-deep);font-size:1rem;line-height:1.3}
+.hero-badge span{font-size:.8rem;color:var(--ink-soft)}
+.hero-badge .ring{
+  width:42px;height:42px;border-radius:50%;flex:0 0	auto;
+  background:conic-gradient(var(--accent) 0 78%,var(--brand-light) 78% 100%);
+  display:grid;place-items:center;font-size:.72rem;font-weight:800;color:var(--brand-deep);
+}
+.hero-badge .ring::after{content:"";position:absolute}
+
+/* ===== Section base ===== */
+.section{padding:clamp(3.2rem,6vw,5.2rem) 0}
+.section-alt{background:var(--white)}
+.section-head{max-width:46rem;margin-bottom:clamp(1.8rem,3.4vw,2.8rem)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.16em;
+  color:var(--brand);background:var(--brand-light);
+  padding:.34rem .9rem;border-radius:999px;margin-bottom:.9rem;
+}
+.section-head h2{
+  font-size:clamp(1.55rem,2.9vw,2.25rem);line-height:1.3;
+  color:var(--brand-deep);margin-bottom:.7rem;
+}
+.section-head p{color:var(--ink-soft)}
+
+/* ===== Cards ===== */
+.card-grid{
+  display:grid;gap:clamp(1.1rem,2.2vw,1.7rem);
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));
+}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .35s cubic-bezier(.2,.7,.3,1),box-shadow .35s ease,border-color .35s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:rgba(31,111,92,.35);
+}
+.card-thumb{position:relative;overflow:hidden}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .6s ease}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.85rem;left:.85rem;
+  background:rgba(255,255,255,.94);color:var(--brand-deep);
+  font-size:.75rem;font-weight:800;padding:.28rem .78rem;border-radius:999px;
+  letter-spacing:.04em;
+}
+.card-body{padding:1.25rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-body h3{font-size:1.12rem;color:var(--brand-deep);line-height:1.4}
+.card-body p{color:var(--ink-soft);font-size:.94rem}
+.card-foot{
+  margin-top:auto;padding-top:.85rem;border-top:1px dashed var(--line);
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  font-size:.84rem;color:var(--ink-soft);
+}
+.chip-btn{
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;
+  font-size:.78rem;font-weight:700;color:var(--brand-deep);
+  transition:background .25s ease,color .25s ease,border-color .25s ease;
+}
+.chip-btn:hover{background:var(--brand-light);border-color:var(--brand)}
+.chip-btn.is-liked{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+/* ===== Filter bar ===== */
+.filter-bar{
+  display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;
+  padding:.7rem .9rem;margin-bottom:1.8rem;
+}
+.section-alt .filter-bar{background:var(--bg)}
+.filter-bar input{
+  flex:1 1 220px;min-width:0;border:none;background:transparent;
+  padding:.5rem .9rem;font-size:.95rem;color:var(--ink);
+}
+.filter-bar input::placeholder{color:#8b96a8}
+.filter-chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.filter-chip{
+  border:1px solid var(--line);background:var(--white);
+  border-radius:999px;padding:.4rem 1rem;font-size:.85rem;font-weight:700;
+  color:var(--ink-soft);transition:all .25s ease;
+}
+.filter-chip:hover{border-color:var(--brand);color:var(--brand)}
+.filter-chip[aria-pressed="true"]{
+  background:var(--brand);color:var(--white);border-color:var(--brand);
+  box-shadow:0 8px 18px rgba(31,111,92,.25);
+}
+.empty-hint{
+  display:none;text-align:center;color:var(--ink-soft);
+  padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);
+  background:var(--bg);
+}
+.empty-hint.show{display:block}
+
+/* ===== Story split ===== */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.8rem,4vw,3.2rem);align-items:center;
+}
+.split-reverse .split-media{order:2}
+.split-media img{
+  border-radius:22px;box-shadow:0 20px 46px rgba(20,52,44,.16);width:100%;
+  aspect-ratio:5/4;object-fit:cover;
+}
+.split-content h2{
+  font-size:clamp(1.5rem,2.8vw,2.1rem);color:var(--brand-deep);
+  line-height:1.32;margin-bottom:1rem;
+}
+.split-content p{color:var(--ink-soft);margin-bottom:1rem}
+.check-list{display:grid;gap:.7rem;margin-top:1.2rem}
+.check-list li{
+  display:flex;gap:.7rem;align-items:flex-start;color:var(--ink);
+  font-size:.96rem;
+}
+.check-list li::before{
+  content:"✓";flex:0 0 auto;width:1.45rem;height:1.45rem;border-radius:50%;
+  display:grid;place-items:center;font-size:.78rem;font-weight:800;
+  background:var(--brand-light);color:var(--brand);margin-top:.18rem;
+}
+
+/* ===== Numbers ===== */
+.stat-band{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));
+  gap:1.2rem;margin-top:2.4rem;
+}
+.stat{
+  background:var(--white);border:1px solid var(--line);border-radius:16px;
+  padding:1.3rem 1.2rem;text-align:center;transition:transform .3s ease,box-shadow .3s ease;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* ===== Voices ===== */
+.voice-grid{
+  display:grid;gap:clamp(1.1rem,2.2vw,1.6rem);
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));
+}
+.voice{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;display:flex;flex-direction:column;gap:.9rem;
+  transition:transform .3s ease,box-shadow .3s ease;
+}
+.voice:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.voice-top{display:flex;align-items:center;gap:.8rem}
+.voice-top img{
+  width:52px;height:52px;border-radius:50%;object-fit:cover;flex:0 0 auto;
+  border:2px solid var(--brand-light);
+}
+.voice-top strong{display:block;color:var(--brand-deep);font-size:.98rem;line-height:1.3}
+.voice-top span{font-size:.8rem;color:var(--ink-soft)}
+.voice p{color:var(--ink-soft);font-size:.94rem}
+.voice-actions{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:999px;padding:.32rem .8rem;
+  font-size:.8rem;font-weight:700;color:var(--ink-soft);
+  transition:all .25s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-light)}
+.icon-btn.is-active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.icon-btn.is-saved{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.9rem;max-width:56rem;margin-inline:auto}
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;
+  overflow:hidden;transition:border-color .3s ease,box-shadow .3s ease;
+}
+.faq-item:hover{border-color:rgba(31,111,92,.4);box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:1.05rem 1.25rem;text-align:left;font-weight:700;color:var(--brand-deep);
+  font-size:1rem;
+}
+.faq-q .plus{
+  flex:0 0 auto;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-weight:800;
+  transition:transform .3s ease,background .3s ease,color .3s ease;
+}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .38s ease;
+}
+.faq-a p{padding:0 1.25rem 1.15rem;color:var(--ink-soft);font-size:.95rem}
+
+/* ===== CTA ===== */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 58%,#2c8f76);
+  color:#fff;border-radius:26px;padding:clamp(2.2rem,5vw,3.6rem);
+  position:relative;overflow:hidden;text-align:center;
+}
+.cta-band::before{
+  content:"";position:absolute;inset:auto -8% -60% -8%;height:120%;
+  background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.16),transparent 60%);
+}
+.cta-band > *{position:relative}
+.cta-band h2{font-size:clamp(1.5rem,3vw,2.2rem);margin-bottom:.8rem;line-height:1.3}
+.cta-band p{color:rgba(255,255,255,.86);max-width:38rem;margin:0 auto 1.6rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+.btn-light{background:#fff;color:var(--brand-deep);box-shadow:0 12px 26px rgba(0,0,0,.18)}
+.btn-light:hover{transform:translateY(-3px)}
+.btn-outline{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6)}
+.btn-outline:hover{background:rgba(255,255,255,.12);transform:translateY(-3px)}
+
+/* ===== Footer ===== */
+.site-footer{background:#132b25;color:#c9d8d3;padding:clamp(2.6rem,5vw,3.8rem) 0 1.6rem;margin-top:clamp(2.4rem,5vw,4rem)}
+.footer-grid{
+  display:grid;gap:2rem;grid-template-columns:1.4fr 1fr 1fr 1fr;
+  padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.12);
+}
+.footer-brand .logo{color:#fff;margin-bottom:.9rem}
+.footer-brand p{font-size:.9rem;color:#9fb5ae;max-width:28em}
+.footer-col h3{color:#fff;font-size:.98rem;margin-bottom:.9rem;letter-spacing:.04em}
+.footer-col li{margin-bottom:.55rem;font-size:.9rem}
+.footer-col a{color:#a9c0b9;transition:color .25s ease}
+.footer-col a:hover{color:#fff}
+.footer-bottom{
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  align-items:center;padding-top:1.3rem;font-size:.84rem;color:#8aa39c;
+}
+.footer-tools{display:flex;flex-wrap:wrap;gap:.6rem}
+.footer-tools button{
+  border:1px solid rgba(255,255,255,.18);border-radius:999px;
+  padding:.34rem .9rem;font-size:.8rem;color:#c9d8d3;
+  transition:all .25s ease;
+}
+.footer-tools button:hover{background:rgba(255,255,255,.12);color:#fff}
+
+/* ===== Toast & Back to top ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:0 14px 32px rgba(0,0,0,.25);
+  z-index:120;opacity:0;transition:transform .35s ease,opacity .35s ease;
+  max-width:88vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;
+  box-shadow:0 12px 26px rgba(31,111,92,.38);
+  opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:opacity .3s ease,transform .3s ease;z-index:110;font-size:1.1rem;
+}
+.back-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.back-top:hover{background:var(--brand-deep)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{gap:2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .primary-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .38s ease;
+  }
+  .primary-nav.open{max-height:420px}
+  .primary-nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.5rem 4vw 1rem}
+  .primary-nav li{border-bottom:1px solid var(--line)}
+  .primary-nav li:last-child{border-bottom:none}
+  .primary-nav a{display:block;padding:.9rem .2rem;font-size:1rem}
+  .primary-nav a::after{display:none}
+  .nav-cta{margin-top:.7rem;text-align:center;display:block}
+  .hero-grid,.split{grid-template-columns:1fr}
+  .split-reverse .split-media{order:0}
+  .hero-figure{transform:none}
+  .hero-badge{position:static;margin-top:1rem;width:fit-content}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-bar{border-radius:18px}
+  .filter-bar input{flex:1 1 100%}
+}
+@media (max-width:480px){
+  .hero-actions .btn{flex:1 1 100%}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div{min-width:44%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="人人天堂首页">
+      <span class="logo-dot" aria-hidden="true"></span>人人天堂
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#spaces">共享空间</a></li>
+        <li><a href="#activities">公益活动</a></li>
+        <li><a href="#story">关于我们</a></li>
+        <li><a href="#voices">伙伴回声</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#join">预约到访</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="hero-tag"><i aria-hidden="true"></i>2026 冬季开放中 · 共 42 处城市站点</span>
+        <h1 id="heroTitle">人人天堂，让每个日常都<em>被温柔接住</em></h1>
+        <p class="hero-lead">
+          人人天堂是一间开在城市街区的公益生活空间。我们把闲置的楼宇改造成可以读书、可以做饭、可以修东西、可以安静发呆的共享场地，用一杯热饮、一张长桌和一群愿意搭把手的人，把邻里之间的距离缩短到一次敲门。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#spaces">浏览共享空间</a>
+          <a class="btn btn-ghost" href="#activities">查看近期活动</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>42</strong><span>城市站点</span></div>
+          <div><strong>18,600+</strong><span>注册志愿者</span></div>
+          <div><strong>97%</strong><span>邻里复访率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="人人天堂共享空间里志愿者与邻里在同一张长桌上整理公益物资" loading="eager" width="900" height="1125">
+        </figure>
+        <div class="hero-badge">
+          <span class="ring" aria-hidden="true">78%</span>
+          <span>
+            <strong>本月温暖指数</strong>
+            <span>由 3,240 位到场伙伴共同打分</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spaces -->
+  <section class="section section-alt" id="spaces" aria-labelledby="spacesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">SHARED SPACES</span>
+        <h2 id="spacesTitle">人人天堂的共享空间，按你的节奏选择</h2>
+        <p>每个站点都保持统一的开放标准：免费进场、无障碍通道、饮水与充电、每周至少三场邻里活动。你可以用搜索框或标签快速找到离你最近的那一间。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="spaceSearch" placeholder="搜索站点名称、所在街区或服务类型，例如：静安、修物、厨房" aria-label="搜索共享空间">
+        <div class="filter-chips" role="group" aria-label="按类型筛选共享空间">
+          <button class="filter-chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="filter-chip" data-tag="阅读" aria-pressed="false">阅读角</button>
+          <button class="filter-chip" data-tag="厨房" aria-pressed="false">共享厨房</button>
+          <button class="filter-chip" data-tag="修物" aria-pressed="false">修物工坊</button>
+          <button class="filter-chip" data-tag="托育" aria-pressed="false">亲子托育</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="spaceGrid">
+        <article class="card" data-tags="阅读 亲子托育" data-keywords="静安 阅读角 河西 亲子">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="人人天堂河西阅读角，木质书架与落地窗前有居民正在翻阅书籍" loading="lazy" width="800" height="500">
+            <span class="card-tag">阅读角</span>
+          </div>
+          <div class="card-body">
+            <h3>河西阅读角</h3>
+            <p>三面书架、二十张可移动矮凳，周末上午有绘本共读，晚上留给自习与写字的人。无需预约，带一本旧书来就能换走另一本。</p>
+            <div class="card-foot">
+              <span>静安 · 河西路 88 号</span>
+              <button class="chip-btn" data-like aria-pressed="false">♡ 点赞 <b data-count>128</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="厨房" data-keywords="长堤 共享厨房 社区食堂 做饭">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=70" alt="人人天堂长堤共享厨房内，几位居民围在料理台旁一起准备公益餐食" loading="lazy" width="800" height="500">
+            <span class="card-tag">共享厨房</span>
+          </div>
+          <div class="card-body">
+            <h3>长堤共享厨房</h3>
+            <p>六台中岛灶台与完整冷藏设备，每周二、四向独居长者派送 120 份热餐。志愿者可以只来洗菜，也可以从零学一道家常菜。</p>
+            <div class="card-foot">
+              <span>长堤 · 沿江里 12 号</span>
+              <button class="chip-btn" data-like aria-pressed="false">♡ 点赞 <b data-count>214</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="修物" data-keywords="青石 修物工坊 维修 缝补 旧物">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=800&q=70" alt="人人天堂青石修物工坊里摆放着待修补的台灯与缝纫工具" loading="lazy" width="800" height="500">
+            <span class="card-tag">修物工坊</span>
+          </div>
+          <div class="card-body">
+            <h3>青石修物工坊</h3>
+            <p>台灯、拉链、木凳、自行车刹车，只要还能救，我们都试着救一次。每月第三个周六开设免费修理课，工具与零件由站点提供。</p>
+            <div class="card-foot">
+              <span>青石 · 老街 3 号院</span>
+              <button class="chip-btn" data-like aria-pressed="false">♡ 点赞 <b data-count>176</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="亲子托育 阅读" data-keywords="梧桐 亲子 托育 绘本 育儿">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1544717297-fa95b6ee9643?auto=format&fit=crop&w=800&q=70" alt="人人天堂梧桐亲子角中，家长志愿者正陪伴孩子阅读绘本" loading="lazy" width="800" height="500">
+            <span class="card-tag">亲子托育</span>
+          </div>
+          <div class="card-body">
+            <h3>梧桐亲子角</h3>
+            <p>为双职工家庭准备的临时托育与绘本空间，每场不超过 12 名儿童，由持证育儿志愿者轮值。家长可在同层自习区等候。</p>
+            <div class="card-foot">
+              <span>梧桐 · 树荫道 27 号</span>
+              <button class="chip-btn" data-like aria-pressed="false">♡ 点赞 <b data-count>302</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="修物 厨房" data-keywords="北苑 茶饮 修物 邻里 咖啡">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1442975631115-c4f7b05b8a2c?auto=format&fit=crop&w=800&q=70" alt="人人天堂北苑站点的窗边茶饮区，桌面摆着修好的旧台灯与茶杯" loading="lazy" width="800" height="500">
+            <span class="card-tag">综合站</span>
+          </div>
+          <div class="card-body">
+            <h3>北苑综合站</h3>
+            <p>面积最大的一处站点，白天是茶饮与修物区，傍晚转成邻里议事厅。居民提出的社区小事会在这里被记录、被跟进、被答复。</p>
+            <div class="card-foot">
+              <span>北苑 · 和平坊 6 号</span>
+              <button class="chip-btn" data-like aria-pressed="false">♡ 点赞 <b data-count>155</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="阅读" data-keywords="南码头 夜读 自习 阅读 安静">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=800&q=70" alt="人人天堂南码头夜读区，暖色台灯照亮一排安静的阅读座位" loading="lazy" width="800" height="500">
+            <span class="card-tag">夜读区</span>
+          </div>
+          <div class="card-body">
+            <h3>南码头夜读区</h3>
+            <p>开放到晚上十点的安静空间，提供台灯、插座与热水。这里不组织活动，只保留翻书声，适合下班后需要一段独处时间的人。</p>
+            <div class="card-foot">
+              <span>南码头 · 渡口巷 9 号</span>
+              <button class="chip-btn" data-like aria-pressed="false">♡ 点赞 <b data-count>241</b></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-hint" id="emptyHint">没有找到匹配的共享空间，试试更换关键词，或直接查看全部分类。</p>
+    </div>
+  </section>
+
+  <!-- Activities -->
+  <section class="section" id="activities" aria-labelledby="activitiesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">WEEKLY ACTIVITIES</span>
+        <h2 id="activitiesTitle">人人天堂近期公益活动安排</h2>
+        <p>所有活动对公众免费开放，到场只需带上一件可回收的小物、一本愿意分享的书，或者只是一个愿意坐下来听别人说完的心情。</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1513481947767-3d5d9c9f6a5a?auto=format&fit=crop&w=800&q=70" alt="人人天堂公益餐桌活动，志愿者将热餐装盒准备送给社区长者" loading="lazy" width="800" height="500">
+            <span class="card-tag">12 月 26 日</span>
+          </div>
+          <div class="card-body">
+            <h3>公益餐桌：冬夜热汤夜</h3>
+            <p>长堤共享厨房联合周边菜市场收集当日余量蔬菜，共同完成 120 份热汤与主食。到场即可参与备菜或分装，活动时长约两小时。</p>
+            <div class="card-foot">
+              <span>长堤共享厨房 · 18:30</span>
+              <button class="chip-btn is-liked" data-like aria-pressed="true">♥ 已点赞 <b data-count>89</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=70" alt="人人天堂修物工坊的修理课堂，居民正在学习为旧台灯更换灯座" loading="lazy" width="800" height="500">
+            <span class="card-tag">12 月 28 日</span>
+          </div>
+          <div class="card-body">
+            <h3>修物课堂：一件旧物的第二次生命</h3>
+            <p>从螺丝松动的台灯到卡住的拉链，工坊老师会带着大家逐件判断能否修复。需自带一件待修物品，工具由站点统一提供。</p>
+            <div class="card-foot">
+              <span>青石修物工坊 · 14:00</span>
+              <button class="chip-btn" data-like aria-pressed="false">♡ 点赞 <b data-count>132</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=70" alt="人人天堂梧桐亲子角的绘本共读活动，孩子们坐在软垫上听故事" loading="lazy" width="800" height="500">
+            <span class="card-tag">每周日上午</span>
+          </div>
+          <div class="card-body">
+            <h3>绘本共读：给孩子一个慢下来的上午</h3>
+            <p>由社区家长轮流担任领读者，每期精选两本图画书，读完后一起做一页手作。三岁以上儿童参与，家长需全程陪同。</p>
+            <div class="card-foot">
+              <span>梧桐亲子角 · 10:00</span>
+              <button class="chip-btn" data-like aria-pressed="false">♡ 点赞 <b data-count>205</b></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="stat-band">
+        <div class="stat"><strong>1,420</strong><span>2026 年累计活动场次</span></div>
+        <div class="stat"><strong>56,800</strong><span>参与人次</span></div>
+        <div class="stat"><strong>310</strong><span>合作社区与店家</span></div>
+        <div class="stat"><strong>4.2 万</strong><span>旧物被修复再用</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="section section-alt" id="story" aria-labelledby="storyTitle">
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=70" alt="人人天堂团队与社区志愿者在共享空间门口合影，背景是门口的绿植墙" loading="lazy" width="900" height="720">
+      </div>
+      <div class="split-content">
+        <span class="eyebrow">OUR STORY</span>
+        <h2 id="storyTitle">人人天堂想做的不只是一间店</h2>
+        <p>2019 年，第一间人人天堂在一条旧菜场旁的空铺里开张。最初只有两排书架、一张旧长桌和一台借来的咖啡机。我们很快发现，人们来这里不只是为了一杯饮品，而是为了一种「被记住」的感觉：有人知道你爱喝什么，有人愿意听你说完今天发生的事。</p>
+        <p>七年之后，人人天堂已经扩展到 42 个城市站点，但运营逻辑没有变化：由社区自己提出需求，由本地志愿者轮值，由站点承担空间成本，不设消费门槛。我们把「公益」拆成一连串具体的小动作，让参与变得轻、变得可重复。</p>
+        <ul class="check-list">
+          <li>所有站点免费开放，不设最低消费，也不强制捐献</li>
+          <li>志愿者需完成不少于 4 小时的岗前说明，包含安全与沟通</li>
+          <li>每季度公开站点运营账目，接受社区监督与提问</li>
+          <li>优先聘用本地低龄长者与长期失业者担任站点协调员</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section class="section" id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">COMMUNITY VOICES</span>
+        <h2 id="voicesTitle">来自人人天堂伙伴的真实回声</h2>
+        <p>他们中有退休教师、外卖骑手、放学后写作业的中学生，也有第一次独自走进陌生空间的人。以下内容由到场伙伴授权发布。</p>
+      </div>
+
+      <div class="voice-grid">
+        <article class="voice">
+          <div class="voice-top">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=70" alt="人人天堂志愿者林姐的肖像" loading="lazy" width="160" height="160">
+            <span><strong>林 姐</strong><span>青石站 · 修物志愿者 3 年</span></span>
+          </div>
+          <p>退休后本来在家看电视，现在每周三都记着去工坊。上周帮人修好一把旧剪刀，对方说那是她母亲留下的。我觉得自己有用了。</p>
+          <div class="voice-actions">
+            <button class="icon-btn" data-like aria-pressed="false">♡ 赞 <b data-count>46</b></button>
+            <button class="icon-btn" data-save aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn" data-copy>⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="voice">
+          <div class="voice-top">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=70" alt="人人天堂常客陈先生的肖像" loading="lazy" width="160" height="160">
+            <span><strong>陈 屿</strong><span>长堤站 · 外卖骑手</span></span>
+          </div>
+          <p>中午送完单子能在这里坐二十分钟，有水有电，没人催我。上个月还学会煮了一锅番茄汤，回去做给我女儿吃，她说比外面好吃。</p>
+          <div class="voice-actions">
+            <button class="icon-btn" data-like aria-pressed="false">♡ 赞 <b data-count>73</b></button>
+            <button class="icon-btn" data-save aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn" data-copy>⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="voice">
+          <div class="voice-top">
+            <img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?auto=format&fit=crop&w=160&q=70" alt="人人天堂周末小读者阿澍在阅读角的照片" loading="lazy" width="160" height="160">
+            <span><strong>阿 澍</strong><span>河西站 · 常来写作业的初中生</span></span>
+          </div>
+          <p>家里桌子和网络都不太好，放学后我会先来阅读角。这里的阿姨会提醒我别趴着写字，还借了我一本讲天文的书。</p>
+          <div class="voice-actions">
+            <button class="icon-btn" data-like aria-pressed="false">♡ 赞 <b data-count>61</b></button>
+            <button class="icon-btn" data-save aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn" data-copy>⧉ 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head" style="margin-inline:auto;text-align:center">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于人人天堂的常见问题</h2>
+        <p>第一次来之前，你可能想知道这些。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">进入人人天堂共享空间需要付费或预约吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。所有站点的公共区域免费开放，日常到访无需预约；只有亲子托育与课程类活动因名额与安全要求需要提前登记，登记通道在每个站点页面上线。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通人可以申请成为人人天堂的志愿者吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。年满 16 周岁即可报名，入职前需完成 4 小时岗前说明，内容包括站点安全、沟通方式与应急预案。志愿者每月至少值班两次，时长灵活，可选择备菜、修物、陪读或现场秩序维护等岗位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">捐书或捐旧物有哪些要求？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>书籍需无明显缺页、污损与异味；旧物优先接收可修补的小家电、木质家具、缝纫用品和工具。站点的修物工坊会先做检查，无法修复的物品将交由正规回收渠道处理，并在季度账目中公示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">站点是否提供无障碍设施与儿童友好支持？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>全部站点均设有无障碍坡道或平层入口、无障碍卫生间与低位服务台。亲子托育站点配备儿童座椅、防撞包边与急救箱，家长可在同层自习区等候，需要临时照看时可在前台登记。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">人人天堂如何保证账目公开与社区监督？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每个站点每季度发布一份简明收支说明，覆盖场地租金、耗材、活动成本与志愿者实际支出。社区居民可申请参与季度说明会，提出质疑或建议，站点须在下一次说明会上回应处理结果。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="joinTitle">下一个人人天堂，可能就在你家楼下</h2>
+        <p>你可以先来坐一会儿，再决定要不要留下点什么。带一本书、带一件旧物，或者只带自己，都可以。</p>
+        <div class="cta-actions">
+          <a class="btn btn-light" href="#spaces">查找最近站点</a>
+          <a class="btn btn-outline" href="#activities">报名近期活动</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top"><span class="logo-dot" aria-hidden="true"></span>人人天堂</a>
+        <p>人人天堂是一间开在城市街区的公益生活空间，用共享场地、公益工坊与邻里互助活动，把日常过得更有人情味。</p>
+      </div>
+      <div class="footer-col">
+        <h3>站点与空间</h3>
+        <ul>
+          <li><a href="#spaces">河西阅读角</a></li>
+          <li><a href="#spaces">长堤共享厨房</a></li>
+          <li><a href="#spaces">青石修物工坊</a></li>
+          <li><a href="#spaces">梧桐亲子角</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#activities">公益活动日历</a></li>
+          <li><a href="#story">志愿者报名</a></li>
+          <li><a href="#faq">捐赠与回收说明</a></li>
+          <li><a href="#faq">账目公开</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>联系站点</h3>
+        <ul>
+          <li>热线：400-860-2026</li>
+          <li>邮箱：hello@renrentiantang.example</li>
+          <li>办公：青石老街区综合服务中心</li>
+          <li>值班时间：每日 09:00 – 21:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 人人天堂 · 城市公益生活空间。保留所有权利。</span>
+      <div class="footer-tools">
+        <button type="button" id="copyPage">复制本页链接</button>
+        <button type="button" id="sharePage">分享给朋友</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  var toastTimer = null;
+  function showToast(msg) {
+    var t = document.getElementById("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove("show"); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var primaryNav = document.getElementById("primaryNav");
+  navToggle.addEventListener("click", function () {
+    var open = primaryNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  primaryNav.addEventListener("click", function (e) {
+    if (e.target.tagName === "A") {
+      primaryNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  /* 头部滚动阴影 + 回到顶部 */
+  var header = document.querySelector(".site-header");
+  var backTop = document.getElementById("backTop");
+  function onScroll() {
+    var y = window.scrollY || window.pageYOffset;
+    header.classList.toggle("scrolled", y > 12);
+    backTop.classList.toggle("show", y > 520);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  backTop.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  /* 2. 共享空间搜索 / 标签筛选 */
+  var searchInput = document.getElementById("spaceSearch");
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".filter-chip"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#spaceGrid .card"));
+  var emptyHint = document.getElementById("emptyHint");
+  var activeTag = "all";
+
+  function applyFilter() {
+    var kw = (searchInput.value || "").trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var tags = (card.dataset.tags || "").split(/\s+/);
+      var text = (card.textContent + " " + (card.dataset.keywords || "")).toLowerCase();
+      var tagOk = activeTag === "all" || tags.indexOf(activeTag) > -1;
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var pass = tagOk && kwOk;
+      card.style.display = pass ? "" : "none";
+      if (pass) visible++;
+    });
+    emptyHint.classList.toggle("show", visible === 0);
+  }
+  searchInput.addEventListener("input", applyFilter);
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      activeTag = chip.dataset.tag;
+      chips.forEach(function (c) { c.setAttribute("aria-pressed", c === chip ? "true" : "false"); });
+      applyFilter();
+    });
+  });
+
+  /* 3. 点赞数字变化（卡片 + 回声） */
+  document.addEventListener("click", function (e) {
+    var likeBtn = e.target.closest("[data-like]");
+    if (likeBtn) {
+      var countEl = likeBtn.querySelector("[data-count]");
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = likeBtn.getAttribute("aria-pressed") === "true";
+      if (liked) {
+        likeBtn.setAttribute("aria-pressed", "false");
+        likeBtn.classList.remove("is-liked");
+        countEl.textContent = n - 1;
+        likeBtn.innerHTML = likeBtn.innerHTML.replace(/^[^<]*/, "♡ 点赞 ");
+      } else {
+        likeBtn.setAttribute("aria-pressed", "true");
+        likeBtn.classList.add("is-liked");
+        countEl.textContent = n + 1;
+        likeBtn.innerHTML = likeBtn.innerHTML.replace(/^[^<]*/, "♥ 已点赞 ");
+      }
+      countEl.textContent = String(parseInt(countEl.textContent, 10));
+      return;
+    }
+
+    /* 4. 收藏状态切换 */
+    var saveBtn = e.target.closest("[data-save]");
+    if (saveBtn) {
+      var saved = saveBtn.getAttribute("aria-pressed") === "true";
+      saveBtn.setAttribute("aria-pressed", saved ? "false" : "true");
+      saveBtn.classList.toggle("is-saved", !saved);
+      saveBtn.textContent = saved ? "☆ 收藏" : "★ 已收藏";
+      showToast(saved ? "已取消收藏" : "已加入收藏，可在个人页面查看");
+      return;
+    }
+
+    /* 5. 复制链接 */
+    var copyBtn = e.target.closest("[data-copy]");
+    if (copyBtn) {
+      var url = window.location.href.split("#")[0] + "#voices";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () {
+          showToast("链接已复制，欢迎分享给朋友");
+        }).catch(function () {
+          showToast("复制失败，请手动复制地址栏链接");
+        });
+      } else {
+        showToast("链接地址：" + url);
+      }
+      return;
+    }
+  });
+
+  /* 6. FAQ 展开折叠 */
+  document.querySelectorAll(".faq-item").forEach(function (item) {
+    var q = item.querySelector(".faq-q");
+    var a = item.querySelector(".faq-a");
+    q.addEventListener("click", function () {
+      var open = item.classList.toggle("open");
+      q.setAttribute("aria-expanded", open ? "true" : "false");
+      a.style.maxHeight = open ? a.scrollHeight + "px" : "0px";
+    });
+  });
+
+  /* 页脚分享 */
+  document.getElementById("sharePage").addEventListener("click", function () {
+    var url = window.location.href.split("#")[0];
+    if (navigator.share) {
+      navigator.share({ title: "人人天堂", text: "城市公益生活空间，来坐一会儿。", url: url }).catch(function () {});
+    } else {
+      showToast("可复制页面链接分享给身边的朋友");
+    }
+  });
+
+  /* 页脚复制 */
+  document.getElementById("copyPage").addEventListener("click", function () {
+    var url = window.location.href.split("#")[0];
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast("本页链接已复制");
+      }).catch(function () {
+        showToast("复制失败，请手动复制地址栏链接");
+      });
+    } else {
+      showToast("本页链接：" + url);
+    }
+  });
+})();
+</script>
+</body>
+</html>
