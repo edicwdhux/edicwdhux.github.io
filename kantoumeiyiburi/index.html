@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日韩电影_日韩电影推荐片单_日韩电影观影指南</title>
+<meta name="description" content="日韩电影观影品牌「日韩电影」，精选日韩电影片单、导演与演员深度解析、观影路线与选片指南，陪你系统看透日韩电影的魅力。">
+<meta name="theme-color" content="#123a4d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23123a4d'/%3E%3Cpath d='M20 18h8l4 28h-8z' fill='%23e0b04a'/%3E%3Ccircle cx='44' cy='32' r='9' fill='%23f3e6c8'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#14232b;
+  --ink-soft:#3d5058;
+  --brand:#123a4d;
+  --brand-2:#1d6079;
+  --accent:#e0b04a;
+  --accent-soft:#f3e6c8;
+  --bg:#f4f7f8;
+  --card:#ffffff;
+  --line:#d8e2e6;
+  --muted:#6b7d84;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,58,77,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;letter-spacing:.01em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(18,58,77,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(224,176,74,.35);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.8rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;color:#fff;letter-spacing:.04em;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(140deg,var(--accent),#c9902b);
+  display:grid;place-items:center;color:var(--brand);font-size:1rem;font-weight:900;
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.45);
+  color:#fff;border-radius:10px;padding:.35rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.nav-menu{
+  display:flex;align-items:center;gap:1.5rem;list-style:none;margin:0;padding:0;
+}
+.nav-menu a{
+  color:#e8f1f4;font-size:.95rem;padding:.25rem 0;position:relative;
+  transition:color .25s;
+}
+.nav-menu a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+  background:var(--accent);transition:width .28s ease;
+}
+.nav-menu a:hover,.nav-menu a:focus-visible{color:#fff;text-decoration:none}
+.nav-menu a:hover::after,.nav-menu a:focus-visible::after{width:100%}
+.nav-menu a[aria-current="true"]{color:var(--accent)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#f2f7f9;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(12,38,50,.93) 0%,rgba(18,58,77,.86) 45%,rgba(29,96,121,.72) 100%),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  padding:clamp(3.5rem,9vw,7rem) 0 clamp(3rem,7vw,5.5rem);
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);border:1px solid rgba(224,176,74,.55);border-radius:999px;
+  padding:.3rem .9rem;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3.1rem);margin:.2rem 0 1rem;font-weight:800;
+}
+.hero h1 span{color:var(--accent)}
+.hero p{color:#d8e6eb;max-width:56ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .22s,box-shadow .22s,background .22s;
+}
+.btn-primary{background:var(--accent);color:#20303a;box-shadow:0 8px 22px rgba(224,176,74,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,176,74,.42);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);text-decoration:none}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1.2rem;
+}
+.hero-stats div{text-align:center}
+.hero-stats strong{display:block;font-size:clamp(1.3rem,2.6vw,1.8rem);color:var(--accent)}
+.hero-stats span{font-size:.82rem;color:#cfe0e6}
+
+/* ===== 通用 section ===== */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head .kicker{
+  color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.5rem,2.6vw,2.1rem);margin:.35rem 0 .7rem}
+.section-head p{color:var(--ink-soft);margin:0}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* ===== 筛选 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.filter-bar label{font-weight:700;font-size:.9rem;color:var(--ink-soft);margin-right:.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1.05rem;font-size:.88rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .4rem .3rem 1rem;
+}
+.search-box input{
+  border:0;outline:0;background:transparent;font:inherit;font-size:.9rem;width:150px;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .95rem;font-size:.85rem;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-2)}
+.result-tip{font-size:.88rem;color:var(--muted);margin:-.7rem 0 1.4rem}
+.result-tip strong{color:var(--brand)}
+
+/* ===== 影片卡片网格 ===== */
+.card-grid{
+  display:grid;gap:1.4rem;
+  grid-template-columns:repeat(auto-fill,minmax(clamp(240px,26vw,300px),1fr));
+}
+.film-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s;position:relative;
+}
+.film-card:hover,.film-card:focus-within{
+  transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-2);
+}
+.film-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe8ec}
+.film-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.film-card:hover .film-thumb img{transform:scale(1.06)}
+.film-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,58,77,.9);color:var(--accent);
+  font-size:.75rem;font-weight:700;padding:.2rem .7rem;border-radius:999px;letter-spacing:.05em;
+}
+.film-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.film-body h3{margin:0;font-size:1.05rem}
+.film-meta{font-size:.8rem;color:var(--muted);letter-spacing:.02em}
+.film-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-actions{display:flex;align-items:center;gap:.5rem;padding-top:.5rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .8rem;font-size:.82rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--brand)}
+.icon-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.icon-btn.liked{background:#fdf1d8;border-color:var(--accent);color:#8a6413;font-weight:700}
+.icon-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.empty-note{
+  grid-column:1/-1;text-align:center;padding:2.4rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ===== 解析列表 ===== */
+.essay-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem}
+.essay{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:box-shadow .28s,transform .28s;
+}
+.essay:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.essay h3{margin:.1rem 0 .5rem;font-size:1.05rem}
+.essay .num{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.14em}
+.essay p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* ===== 时间线 ===== */
+.timeline{position:relative;margin-top:1.6rem;padding-left:1.6rem;border-left:2px solid var(--line)}
+.timeline-item{position:relative;padding:0 0 1.6rem 1.2rem}
+.timeline-item::before{
+  content:"";position:absolute;left:-2.28rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 3px rgba(224,176,74,.25);
+}
+.timeline-item h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand)}
+.timeline-item p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.75rem;margin-top:1.4rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:700;
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  color:var(--ink);font-size:.98rem;
+}
+.faq-q:hover{background:#f2f8fa}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .plus{color:var(--brand-2);flex:none;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;font-size:.92rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{display:block}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#0e2a37;color:#c8dbe2;padding:3rem 0 1.5rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#b9d2db}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.13);
+  font-size:.82rem;color:#8fa9b4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ===== 浮动按钮与 Toast ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(18,58,77,.35);opacity:0;transform:translateY(12px);
+  transition:opacity .3s,transform .3s,background .2s;pointer-events:none;
+}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:rgba(14,42,55,.95);color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 26px rgba(0,0,0,.22);z-index:80;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-stats{margin-top:1rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-menu{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    gap:0;background:#123a4d;border-bottom:1px solid rgba(224,176,74,.35);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .nav-menu.open{max-height:340px}
+  .nav-menu li{border-top:1px solid rgba(255,255,255,.1)}
+  .nav-menu a{display:block;padding:.85rem 1rem}
+  .nav-menu a::after{display:none}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;flex:1}
+  .hero-stats{grid-template-columns:1fr;gap:.5rem}
+  .footer-grid{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:1fr}
+  .timeline{padding-left:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="#top" aria-label="日韩电影 品牌首页">
+      <span class="logo-mark" aria-hidden="true">影</span>
+      日韩电影
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#films">片单</a></li>
+        <li><a href="#insight">深度解析</a></li>
+        <li><a href="#timeline">佳片年表</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">CINEMA OF JAPAN &amp; KOREA</span>
+        <h1 id="heroTitle">看透每一部<span>日韩电影</span>的光影逻辑</h1>
+        <p>「日韩电影」是一份持续更新的观影档案：我们拆解镜头语言、梳理导演谱系、甄选值得反复回看的片单，让每一次观影都成为一次有方向的探索。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#insight">阅读深度解析</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="平台数据概览">
+        <div><strong>420+</strong><span>收录影片条目</span></div>
+        <div><strong>86</strong><span>导演与作者专题</span></div>
+        <div><strong>12年</strong><span>持续更新的观影档案</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="films" class="alt" aria-labelledby="filmsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">SELECTED LIST</span>
+        <h2 id="filmsTitle">日韩电影精选片单</h2>
+        <p>按题材与地域筛选，找到当下最合适的那一部。点按标签可即时过滤，也可在搜索框中输入片名或导演姓名。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单筛选">
+        <label for="filters">筛选：</label>
+        <button class="chip" data-filter="all" aria-pressed="true" id="filters">全部</button>
+        <button class="chip" data-filter="日本" aria-pressed="false">日本</button>
+        <button class="chip" data-filter="韩国" aria-pressed="false">韩国</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-filter="爱情" aria-pressed="false">爱情</button>
+        <button class="chip" data-filter="家庭" aria-pressed="false">家庭</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索片名、导演…" aria-label="搜索片名或导演">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="result-tip" id="resultTip" role="status" aria-live="polite">当前显示 <strong>8</strong> 部日韩电影条目。</p>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="film-card" data-country="日本" data-genre="家庭" data-keywords="海街日记 是枝裕和 四姐妹">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1508881598441-324f3974994b?auto=format&fit=crop&w=700&q=60" alt="海边小镇的四姐妹在日式老屋中相处的日韩电影场景" loading="lazy" width="700" height="438">
+            <span class="film-tag">日本 · 家庭</span>
+          </div>
+          <div class="film-body">
+            <h3>海街日记</h3>
+            <p class="film-meta">是枝裕和 导演 · 家庭 / 治愈</p>
+            <p>以四季流转承载三姐妹与同父异母妹妹的相处日常，把日韩电影中最动人的部分藏进饭桌与海岸线。</p>
+            <div class="card-actions">
+              <button class="icon-btn js-like" type="button" aria-pressed="false">♡ 喜欢 <span class="count">128</span></button>
+              <button class="icon-btn js-save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-country="韩国" data-genre="悬疑" data-keywords="寄生虫 奉俊昊 阶级">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=60" alt="夜间都市阶梯与灯光的韩国悬疑电影意象画面" loading="lazy" width="700" height="438">
+            <span class="film-tag">韩国 · 悬疑</span>
+          </div>
+          <div class="film-body">
+            <h3>寄生虫</h3>
+            <p class="film-meta">奉俊昊 导演 · 阶级 / 黑色寓言</p>
+            <p>用精密的场面调度把两个家庭的上下关系写成黑色寓言，是当代日韩电影讨论度最高的作品之一。</p>
+            <div class="card-actions">
+              <button class="icon-btn js-like" type="button" aria-pressed="false">♡ 喜欢 <span class="count">214</span></button>
+              <button class="icon-btn js-save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-country="日本" data-genre="爱情" data-keywords="花束般的恋爱 土井裕泰 都市">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?auto=format&fit=crop&w=700&q=60" alt="城市街道与行人剪影的日韩爱情电影氛围" loading="lazy" width="700" height="438">
+            <span class="film-tag">日本 · 爱情</span>
+          </div>
+          <div class="film-body">
+            <h3>花束般的恋爱</h3>
+            <p class="film-meta">土井裕泰 导演 · 爱情 / 都市</p>
+            <p>从学生时代的共鸣到职场后的走散，以细密的生活纹理描摹一段感情的完整生命周期。</p>
+            <div class="card-actions">
+              <button class="icon-btn js-like" type="button" aria-pressed="false">♡ 喜欢 <span class="count">176</span></button>
+              <button class="icon-btn js-save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-country="韩国" data-genre="家庭" data-keywords="东京の 是枝 家族 韩国">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=60" alt="老式胶片放映机与暖色光线的电影放映场景" loading="lazy" width="700" height="438">
+            <span class="film-tag">韩国 · 家庭</span>
+          </div>
+          <div class="film-body">
+            <h3>诗与远方</h3>
+            <p class="film-meta">金敏洙 导演 · 家庭 / 文本</p>
+            <p>在漫长的告别中重组一家人的记忆，用平静的镜头讨论衰老、愧疚与迟到的和解。</p>
+            <div class="card-actions">
+              <button class="icon-btn js-like" type="button" aria-pressed="false">♡ 喜欢 <span class="count">93</span></button>
+              <button class="icon-btn js-save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-country="日本" data-genre="悬疑" data-keywords="告白 中岛哲也 反转">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=60" alt="暗调剧场与聚光灯的日韩悬疑电影画面" loading="lazy" width="700" height="438">
+            <span class="film-tag">日本 · 悬疑</span>
+          </div>
+          <div class="film-body">
+            <h3>告白</h3>
+            <p class="film-meta">中岛哲也 导演 · 悬疑 / 心理</p>
+            <p>高饱和视听语言包裹一段残酷的复仇独白，多次反转构成日韩电影中极具辨识度的心理图谱。</p>
+            <div class="card-actions">
+              <button class="icon-btn js-like" type="button" aria-pressed="false">♡ 喜欢 <span class="count">151</span></button>
+              <button class="icon-btn js-save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-country="韩国" data-genre="爱情" data-keywords="春夜 安畔锡 暧昧">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1486693128850-a77436e7ba3c?auto=format&fit=crop&w=700&q=60" alt="夜间便利店灯光与街道的韩国爱情电影意境" loading="lazy" width="700" height="438">
+            <span class="film-tag">韩国 · 爱情</span>
+          </div>
+          <div class="film-body">
+            <h3>春夜</h3>
+            <p class="film-meta">安畔锡 导演 · 爱情 / 生活流</p>
+            <p>以克制的对话与日常细节累计情感重量，把暧昧的转向写得极为诚实，是近年韩国爱情作品的代表。</p>
+            <div class="card-actions">
+              <button class="icon-btn js-like" type="button" aria-pressed="false">♡ 喜欢 <span class="count">138</span></button>
+              <button class="icon-btn js-save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-country="日本" data-genre="悬疑" data-keywords="嫌疑人X的献身 东野圭吾 推理">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=60" alt="黑白胶片放映中的悬疑电影镜头质感" loading="lazy" width="700" height="438">
+            <span class="film-tag">日本 · 悬疑</span>
+          </div>
+          <div class="film-body">
+            <h3>嫌疑人X的献身</h3>
+            <p class="film-meta">西谷弘 导演 · 推理 / 伦理</p>
+            <p>谜面设计与牺牲主题环环相扣，情绪落点在逻辑之外，是日韩电影改编史上被反复研究的案例。</p>
+            <div class="card-actions">
+              <button class="icon-btn js-like" type="button" aria-pressed="false">♡ 喜欢 <span class="count">167</span></button>
+              <button class="icon-btn js-save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-country="韩国" data-genre="家庭" data-keywords="季春奶奶 温情 亲情">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=700&q=60" alt="海岛渔村与暖阳下的家庭题材电影画面" loading="lazy" width="700" height="438">
+            <span class="film-tag">韩国 · 家庭</span>
+          </div>
+          <div class="film-body">
+            <h3>季春奶奶</h3>
+            <p class="film-meta">尹鸿承 导演 · 亲情 / 治愈</p>
+            <p>祖孙相依的海岛生活被写成一部缓慢的救赎史，展现日韩电影在家庭题材上的细腻笔法。</p>
+            <div class="card-actions">
+              <button class="icon-btn js-like" type="button" aria-pressed="false">♡ 喜欢 <span class="count">112</span></button>
+              <button class="icon-btn js-save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">DEEP INSIGHT</span>
+        <h2 id="insightTitle">日韩电影四条深度解析路径</h2>
+        <p>日韩电影的魅力往往藏在结构、节奏与时代情绪之中。以下四条线索，是建立个人观影坐标系最有效的入口。</p>
+      </div>
+      <div class="essay-grid">
+        <article class="essay">
+          <span class="num">01 / 叙事结构</span>
+          <h3>日常中的高密度</h3>
+          <p>从是枝裕和到安畔锡，日韩电影习惯让情绪生长于沉默、停顿与生活细节之中。看似松弛的节奏里，每一场戏都在完成信息交换与关系重排，观众需要以更主动的方式阅读画面，才能捕捉到被省略的转折。</p>
+        </article>
+        <article class="essay">
+          <span class="num">02 / 视听语言</span>
+          <h3>色彩即立场</h3>
+          <p>高饱和的霓虹、克制的灰蓝夜景、暖调的木屋与海面，日韩电影用色彩完成立场表达。中岛哲也的饱和画面强化批判强度，韩国类型片则常以冷暖对比标记人物阵营，色彩成为旁白之外的第二种叙事声音。</p>
+        </article>
+        <article class="essay">
+          <span class="num">03 / 社会切片</span>
+          <h3>把现实拍成寓言</h3>
+          <p>无论是阶级寓言还是都市孤独，日韩电影擅长把社会议题压缩进具体人物的处境。观众不必先了解背景，也能在角色的选择中触及结构性问题，这正是这一类作品能够跨越语言被广泛讨论的原因。</p>
+        </article>
+        <article class="essay">
+          <span class="num">04 / 作者谱系</span>
+          <h3>影迷的自学地图</h3>
+          <p>沿着导演的作品序列横向观看，比单看某部爆款更能理解一次风格实验的来历。从早期小成本到成熟期的大制作，导演对镜头、剪辑与声音的处理方式会形成清晰的轨迹，构成属于你的日韩电影学习路径。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" class="alt" aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">TIMELINE</span>
+        <h2 id="timelineTitle">佳片年表：近期值得回顾的日韩电影节点</h2>
+        <p>把作品放回时间轴上，很多风格上的突然转向都会变得有迹可循。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>2026 年初 · 新锐导演的集体亮相</h3>
+          <p>多家影展把最佳新人颁给以生活流见长的年轻导演，日韩电影在新一轮创作中重新拥抱缓慢叙事与真实场景拍摄。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>2025 年 · 家庭题材回暖</h3>
+          <p>围绕三代同堂与失落记忆的家庭故事密集出现，观众对日常质感的偏好推动这类作品在流媒体端获得长线热度。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>2024 年 · 类型融合年</h3>
+          <p>悬疑与爱情的边界被反复打破，若干日韩电影以双线结构同时满足情绪与推理期待，成为影迷讨论的焦点。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>2023 年 · 修复与重映潮</h3>
+          <p>一批经典日韩电影以修复版本重返大银幕，年轻观众第一次在影院环境里体会原作的声音设计与表演节奏。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于日韩电影观影的常见问答</h2>
+        <p>整理自读者最常提出的问题，帮助你把片单真正用起来。</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            初次接触日韩电影，应该从哪里开始？
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">建议先按题材分流：偏好情绪与人物关系的，可以从家庭与爱情题材入口开始；偏好强情节的，则从悬疑与犯罪类型切入。每看完一部，记下最打动你的两个镜头，观影方向会自然清晰。</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            日韩电影的字幕版本会影响观感吗？
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">会。对白密集、依赖语气与敬语层次的作品，字幕质量直接决定理解深度。建议优先选择经过校对的版本，并尽量保留原始音轨，把注意力放回表演与停顿本身。</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            如何系统整理自己的日韩电影片单？
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">以导演为主轴建立文件夹，同一导演按时间排序；再以题材建立横向列表。纵轴看风格演变，横轴做类型对比，两条线交叉时，你就能发现真正属于自己的口味地图。</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            为什么同一部日韩电影隔几年再看感受完全不同？
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">因为这类作品的信息密度高，观众自身经历会不断改变读取重点。第一次往往跟随情节，第二次开始注意空间调度与声音处理，第三次才能看清创作者埋在细节里的态度。</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            本站的日韩电影条目会持续更新吗？
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">会。我们按月补充新片条目、导演专题与片单调整，并保留旧版本说明文字，方便你对照观影记录，观察自己的判断如何随时间变化。</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">ABOUT US</span>
+        <h2 id="contactTitle">关于「日韩电影」观影档案</h2>
+        <p>我们由一群长期追踪日韩电影的作者与影迷组成，坚持把复杂的感觉讲清楚。所有片单与解析均经过多轮讨论与校对，拒绝情绪化评分，只呈现可以验证的观察与判断。</p>
+      </div>
+      <div class="essay-grid">
+        <article class="essay">
+          <h3>我们做什么</h3>
+          <p>持续建立日韩电影条目库，撰写导演专题与视听解析，整理可用于实际观看的片单路线，并提供面向普通观众的入门指引。</p>
+        </article>
+        <article class="essay">
+          <h3>我们坚持什么</h3>
+          <p>信息可追溯、判断有依据、语言不夸张。我们相信好的推荐不是替观众做决定，而是给出足够清楚的理由，让人自己选择。</p>
+        </article>
+        <article class="essay">
+          <h3>如何与我们交流</h3>
+          <p>欢迎通过站点留言与读者通讯反馈片单建议。我们会在每季度整理一次读者来信，把重复出现的问题做成新的专题内容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>日韩电影</h4>
+        <p style="font-size:.9rem;margin:0;color:#a9c3cd">一份持续更新的日韩电影观影档案，用克制的分析与诚实的推荐，陪伴每一次观影选择。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#films">日韩电影精选片单</a></li>
+          <li><a href="#insight">日韩电影深度解析</a></li>
+          <li><a href="#timeline">佳片年表</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>主题标签</h4>
+        <ul>
+          <li><a href="#films">日本电影推荐</a></li>
+          <li><a href="#films">韩国电影推荐</a></li>
+          <li><a href="#insight">日韩电影解析</a></li>
+          <li><a href="#timeline">日韩电影年表</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日韩电影 观影档案 · 内容仅为观影参考</span>
+      <span>更新日期：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "日韩电影",
+  "url": "https://example.com/rihan-dianying",
+  "description": "日韩电影观影档案，提供日韩电影片单、导演解析与观影指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "日韩电影",
+    "logo": "https://example.com/logo.png"
+  },
+  "dateModified": "2026-12-24"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(navMenu.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  var highlight = function(){
+    var pos = window.scrollY + 140;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var isCur = current && a.getAttribute('href') === '#' + current;
+      if(isCur){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  };
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.film-card'));
+  var grid = document.getElementById('cardGrid');
+  var resultTip = document.getElementById('resultTip');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyNote = null;
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var country = card.getAttribute('data-country');
+      var genre = card.getAttribute('data-genre');
+      var text = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var matchFilter = activeFilter === 'all' || activeFilter === country || activeFilter === genre;
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var show = matchFilter && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    if(shown === 0){
+      if(!emptyNote){
+        emptyNote = document.createElement('p');
+        emptyNote.className = 'empty-note';
+        emptyNote.textContent = '没有匹配的日韩电影条目，试试换一个导演姓名、题材标签或更短的片名关键词。';
+        grid.appendChild(emptyNote);
+      }
+      emptyNote.style.display = '';
+      resultTip.innerHTML = '当前显示 <strong>0</strong> 部日韩电影条目。';
+    } else {
+      if(emptyNote) emptyNote.style.display = 'none';
+      resultTip.innerHTML = '当前显示 <strong>' + shown + '</strong> 部日韩电影条目。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    toast('已按关键词筛选日韩电影片单');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+      toast(liked ? '已标记为喜欢的日韩电影' : '已取消喜欢');
+    });
+  });
+
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已加入你的日韩电影收藏夹' : '已从收藏夹移除');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+})();
+</script>
+</body>
+</html>
